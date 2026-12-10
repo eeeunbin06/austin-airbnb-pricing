@@ -18,8 +18,7 @@ We used the September 17, 2026 Austin listings file from Inside Airbnb.
 The original dataset contained 11,111 listings. After removing listings
 without a usable nightly price, 10,005 remained for analysis.
 
-[Download the Austin listings file used in this project]([listings.csv.gz](https://github.com/user-attachments/files/36186015/listings.csv.gz)
-)
+[Download the Austin listings file used in this project]([listings.csv.gz](https://github.com/user-attachments/files/36186015/listings.csv.gz))
 
 
 ## How to run the notebook
